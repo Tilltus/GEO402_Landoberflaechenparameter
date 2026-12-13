@@ -1,0 +1,13 @@
+{
+  "tests": 4,
+  "ergebnis": "bestanden",
+  "daten": "ausschliesslich kuenstliche Testdaten",
+  "tests_inhalt": [
+    "Rechenkern identisch bis auf reine Diagnoserueckgabe",
+    "Vollstaendiger Workflow: Einheiten, NoData, Ersatzwerte, GeoTIFF-Raster",
+    "Identische Originalausgaben und Invarianz der Tiefe bei vertikaler DGM-Verschiebung",
+    "Leere Kandidaten und ungueltige NoData-Definition werden abgewiesen"
+  ],
+  "gee_export_live_getestet": false,
+  "helmeaue_realdatenlauf": false
+}

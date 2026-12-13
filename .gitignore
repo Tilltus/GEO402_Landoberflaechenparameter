@@ -1,0 +1,56 @@
+# Lokale Python-Umgebungen, Cache und Editor-Einstellungen
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Lokale Konfiguration und Zugangsdaten
+.env
+.env.*
+!.env.example
+.earthengine/
+.gcloud/
+credentials*.json
+token.json
+*service_account*.json
+*service-account*.json
+client_secret*.json
+*.key
+*.pem
+*.p12
+config_local.py
+
+# Eingabedaten und erzeugte Ausgaben, auch in Unterordnern
+Inputs/
+Output/
+Helme_Ergebnisse/
+Validierung_Ergebnisse/
+Wassertiefe_Ergebnisse/
+Bevoelkerung_Ergebnisse/
+Download_DGM/
+*_protokoll.json
+download_manifest.json
+
+# Große Raster, Archive und temporäre QGIS-Dateien
+*.tif
+*.tiff
+*.tif.*
+*.vrt
+*.gpkg
+*.gpkg-*
+*.zip
+*.part
+*.aux.xml
+*.qgz~
+*.qgs~
+Zensus2022_*.csv
+*_zensus_exposition_*.csv
+*_zensus_exposition_*.geojson
+*_zeitvergleich_zellen.*

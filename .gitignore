@@ -1,0 +1,67 @@
+# Lokale Python-Umgebungen und temporäre Dateien
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.part
+*.aux.xml
+*.qgz~
+*.qgs~
+
+# Google-Zugangsdaten und lokale Einstellungen
+.env
+.env.*
+.earthengine/
+.gcloud/
+credentials*.json
+token*.json
+client_secret*.json
+*service_account*.json
+*service-account*.json
+application_default_credentials.json
+*.pem
+*.p12
+*.key
+config_local.py
+
+# Nur die vorgesehenen Verzeichnisse und die selbst gezeichnete Grenze
+/input/*
+!/input/Untersuchungsgebiet/
+!/input/Validierung/
+!/input/Geländemodell/
+!/input/Zensus2022_Bevoelkerungszahl/
+/input/*/*
+!/input/*/.gitkeep
+!/input/Untersuchungsgebiet/untersuchungsgebiet_GEE.geojson
+
+# Laufordner, Raster und Auswertungen bleiben lokal
+/output/*
+!/output/Hochwasserkandidaten/
+!/output/Validierung/
+!/output/Wassertiefe/
+!/output/Bevoelkerung/
+/output/*/*
+!/output/*/.gitkeep
+
+# Ältere lokale Pfade und große Dateien
+/Inputs/
+/inputs/
+/Helme_Ergebnisse/
+/Validierung_Ergebnisse/
+/Bevoelkerung_Ergebnisse/
+Wassertiefe_Ergebnisse/
+*.tif
+*.tiff
+*.zip
+*.gpkg
+*.gpkg-*
+Zensus2022_*.csv
+*_protokoll.json
+download_manifest.json

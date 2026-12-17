@@ -1,8 +1,22 @@
-# Direkte Abhängigkeiten für 06, 09 und das Beispiel. Getestet mit Python 3.12.
+# GEO402 Helmeaue | Skripte 04, 05, 06 und 09 | Python 3.12
+# Installation in der aktiven .venv mit python -m pip install -r requirements.txt
+
+# Raster und numerische Berechnungen
 numpy==2.3.5
 rasterio==1.5.2
 scipy==1.17.0
+shapely==2.2.0
+
+# 04 | Sentinel-1 und Google Earth Engine
+earthengine-api==1.7.56
+
+# 05 | EMS-Shapefiles und Koordinatentransformation
+pyshp==2.3.1
+pyproj==3.8.0
+
+# 06 | FLEXTH und Wassertiefen
 opencv-python-headless==5.1.0.95
 astropy==8.0.3
-shapely==2.2.0
+
+# 09 | Karten und Diagramme
 matplotlib==3.10.8

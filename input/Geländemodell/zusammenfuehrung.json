@@ -1,0 +1,48 @@
+{
+  "zeit_utc": "2026-12-09T16:24:55.871119+00:00",
+  "quellen": [
+    {
+      "land": "DE-ST",
+      "manifest": "D:\\_Uni_Jena\\_Master_Stuff\\__9_Semester\\Geo402\\VSC_Skripte\\Helmeaue_DGM_Download\\Inputs\\Hoehenmodell\\Download_DGM\\DE_ST\\download_manifest.json",
+      "manifest_sha256": "475331deb4fa1ab9d6e45cbb9b58df6613c51af2f86889c2f9ee151969962f42",
+      "hoehenkacheln": 212,
+      "leere_dateien": 9
+    },
+    {
+      "land": "DE-TH",
+      "manifest": "D:\\_Uni_Jena\\_Master_Stuff\\__9_Semester\\Geo402\\VSC_Skripte\\Helmeaue_DGM_Download\\Inputs\\Hoehenmodell\\Download_DGM\\DE_TH\\download_manifest.json",
+      "manifest_sha256": "e627c036c2400e5e874b05873282d084ba2bf7678708491e8af3245251a3efd0",
+      "hoehenkacheln": 389,
+      "leere_dateien": 0
+    }
+  ],
+  "aoi_utm32": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          622467.7234419989,
+          5692867.732176362
+        ],
+        [
+          622467.7234419989,
+          5710654.819770801
+        ],
+        [
+          650124.1355010634,
+          5710654.8197708
+        ],
+        [
+          650124.1355010634,
+          5692867.732176363
+        ],
+        [
+          622467.7234419989,
+          5692867.732176362
+        ]
+      ]
+    ]
+  },
+  "ueberlappungsregel": "DE-ST zuerst, DE-TH ergaenzt NoData; keine Interpolation.",
+  "hinweis": "Grenznaht und Datenalter pruefen; Quellenkoordinaten und Hoehen werden nicht angepasst."
+}

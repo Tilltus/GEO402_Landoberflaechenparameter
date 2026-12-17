@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "untersuchungsgebiet_GEE",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{"type":"Feature","properties":{"id":1},"geometry":{"type":"MultiPolygon","coordinates":[[[[10.759547841819787,51.373838010739902],[10.765706155404517,51.53370017639655],[11.164170874293598,51.527024312513085],[11.156625209862732,51.367200008190714],[10.759547841819787,51.373838010739902]]]]}}
+]
+}

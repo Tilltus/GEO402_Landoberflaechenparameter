@@ -1,9 +1,0 @@
-{
-  "repository": "https://code.europa.eu/floods/floods-river/flexth",
-  "commit": "a409e3ba14ba6833539f1a6f6076bdb865cd5207",
-  "committed_date": "2025-07-14T18:52:22.000+02:00",
-  "original_sha256": "ec9801087e297d5ca37d317e0a865fef77346ebc1f0956d56e2e12dff1ad7b35",
-  "instrumented_sha256": "5f2333e0c2cc828656db4cf8684b49d89fbf786eb658dbcb3b1073cbecbdb712",
-  "adaptation": "Return existing diagnostic arrays only; all numerical statements retained.",
-  "license": "EUPL-1.2"
-}

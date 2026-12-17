@@ -1,2 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<qgis version="3.34.0" styleCategories="Symbology"><pipe><rasterrenderer band="1" opacity="1" alphaBand="-1" type="paletted"><colorPalette><paletteEntry value="0" color="#ffffff" label="Kein Treffer" alpha="0" /><paletteEntry value="1" color="#007d9b" label="Hochwasserkandidat" alpha="255" /></colorPalette></rasterrenderer></pipe></qgis>

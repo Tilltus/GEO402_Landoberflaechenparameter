@@ -1,2 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<qgis version="3.34.0" styleCategories="Symbology"><pipe><rasterrenderer band="1" opacity="1" alphaBand="-1" type="paletted"><colorPalette><paletteEntry value="0" color="#ffffff" label="0 Einwohner" alpha="0" /><paletteEntry value="1" color="#c98349" label="Zensuszelle mit Wohnbevölkerung" alpha="255" /></colorPalette></rasterrenderer></pipe></qgis>
